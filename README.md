@@ -14,7 +14,7 @@ Decrypting with the right password restores the original audio bit-for-bit.
 
 ## Installation
 
-Requires Python 3.9+.
+Requires Python 3.10+.
 
 ```bash
 git clone https://github.com/lidorkahalani/wav-audio-encryption.git
